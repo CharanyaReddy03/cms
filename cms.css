@@ -1,0 +1,44 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.navbar{
+    display:flex;
+    align-items: center;
+    padding:20px;
+}
+nav{
+    flex:1;
+    text-align:right;
+}
+nav ul{
+    display:inline-block;
+    list-style-type:none;
+}
+nav ul li{
+    display:inline-block;
+    margin-right:20px;
+}
+a{
+    text-decoration: none;
+    color:#555;
+}
+p{
+    color:#555;
+}
+#hero {
+    background: darkblue; 
+    padding: 5rem 1rem; /* Padding */
+    text-align: center; /* Center text */
+}
+/* Basic Styling Section */
+#Cms {
+    padding: 2rem; /* Padding */
+    background: #f4f4f4; /* White background */
+}
+  
+.Info.text-color {
+    color: black; 
+}
+
